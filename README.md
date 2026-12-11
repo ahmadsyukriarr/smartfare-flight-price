@@ -26,12 +26,15 @@ Indian route data is used as a proof of concept before moving to Malaysian route
 
 - **Source:** Kaggle, [Flight Price Prediction](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction) (Bathwal, 2022), scraped from EaseMyTrip
 - **Coverage:** Flights between India's 6 metro cities, 11 Feb to 31 Mar 2022
-- **Size:** 300,153 rows × 12 columns (cleaned file)
+- **Raw files (included in this repo):** `data/raw/economy.csv` and `data/raw/business.csv`, about 300,261 rows in total
 
-The data is **not stored in this repo**. To get it:
+The raw data is already in the repo, so there is nothing to download after cloning.
 
-1. Download the dataset from the Kaggle link above (free account needed).
-2. Unzip it and place the cleaned CSV in `data/raw/`.
+**Rules for the data:**
+
+- Treat `data/raw/` as **read-only**. Never edit or overwrite these files.
+- Cleaning is done in code (`notebooks/01_cleaning.ipynb`), which reads from `data/raw/` and saves the result to `data/processed/`.
+- Everyone loads the cleaned data from `data/processed/` once it is available.
 
 ## How to run
 
@@ -51,7 +54,8 @@ Then open a notebook in `notebooks/` in VS Code (select the `.venv` kernel) and 
 ```
 smartfare-flight-price/
 ├── data/
-│   └── raw/            # Kaggle CSV goes here (not committed)
+│   ├── raw/            # original Kaggle CSVs (read-only)
+│   └── processed/      # cleaned data, created by the cleaning notebook
 ├── notebooks/          # one notebook per person or task
 ├── src/                # shared Python helpers
 ├── requirements.txt
@@ -66,7 +70,8 @@ smartfare-flight-price/
 
 ## Team rules
 
-- Never push directly to `main`; work on a branch and open a pull request.
+- Never push directly to `main`; work on a branch and open a pull request. Branch protection is not enforced on this repo, so this is a team agreement.
+- Every pull request needs one review from a teammate before merging.
 - Branch names: `feature/<task>` or `fix/<issue>`.
 - Pull `main` before starting work each day.
 - One person per notebook; shared code goes in `src/`.
