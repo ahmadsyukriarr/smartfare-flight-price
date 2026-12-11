@@ -230,6 +230,3 @@ __marimo__/
 .venv/
 .env
 
-# Raw data (download it yourself, see README)
-data/raw/
-*.csv
