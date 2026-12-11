@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+.env
+
+# Raw data (download it yourself, see README)
+data/raw/
+*.csv
