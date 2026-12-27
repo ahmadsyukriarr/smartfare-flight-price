@@ -1,0 +1,327 @@
+{
+  "horizon_days": 14,
+  "forecast_range": [
+    "2022-04-01",
+    "2022-04-14"
+  ],
+  "validation_range": [
+    "2022-03-25",
+    "2022-03-31"
+  ],
+  "empirical_drivers": {
+    "stable_days20_49_business_share": 0.307,
+    "late_booking_overall_multiplier": 1.2802,
+    "late_booking_economy_multiplier": 2.1573
+  },
+  "segments": {
+    "Overall": {
+      "primary_method": "Damped Holt ETS(A,Ad,N)",
+      "validation_metrics": {
+        "Seasonal Naive (lag-7)": {
+          "mae_rm": 14.85,
+          "rmse_rm": 17.2,
+          "mape_pct": 1.74,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "Damped Holt ETS(A,Ad,N)": {
+          "mae_rm": 9.03,
+          "rmse_rm": 12.54,
+          "mape_pct": 1.07,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "SARIMA": {
+          "mae_rm": 32.53,
+          "rmse_rm": 35.49,
+          "mape_pct": 3.81,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        }
+      },
+      "model_params": {
+        "ets_train": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.1444,
+          "smoothing_trend_beta": 0.1444,
+          "damping_trend_phi": 0.8827,
+          "aic": 477.63,
+          "bic": 488.06
+        },
+        "ets_full": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.1446,
+          "smoothing_trend_beta": 0.1446,
+          "damping_trend_phi": 0.882,
+          "aic": 547.96,
+          "bic": 559.31
+        },
+        "sarima_train": {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": 454.34,
+          "bic": 462.9
+        },
+        "sarima_full": {
+          "order": [
+            2,
+            1,
+            1
+          ],
+          "seasonal_order": [
+            0,
+            0,
+            1,
+            7
+          ],
+          "aic": 522.16,
+          "bic": 531.52
+        },
+        "sarima_selected_train_aic": 454.34
+      },
+      "forecast_14d_primary_mean_rm": 837.06,
+      "forecast_14d_primary_range_95_rm": [
+        502.52,
+        1159.55
+      ],
+      "forecast_14d_both_methods_mean_rm": {
+        "Damped Holt ETS(A,Ad,N)": 837.06,
+        "SARIMA": 815.5
+      }
+    },
+    "Economy": {
+      "primary_method": "Damped Holt ETS(A,Ad,N)",
+      "validation_metrics": {
+        "Seasonal Naive (lag-7)": {
+          "mae_rm": 10.1,
+          "rmse_rm": 13.74,
+          "mape_pct": 4.63,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "Damped Holt ETS(A,Ad,N)": {
+          "mae_rm": 4.48,
+          "rmse_rm": 5.43,
+          "mape_pct": 2.06,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "SARIMA": {
+          "mae_rm": 38.56,
+          "rmse_rm": 42.22,
+          "mape_pct": 18.08,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        }
+      },
+      "model_params": {
+        "ets_train": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.9999,
+          "smoothing_trend_beta": 0.0001,
+          "damping_trend_phi": 0.9202,
+          "aic": 400.08,
+          "bic": 410.51
+        },
+        "ets_full": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.9999,
+          "smoothing_trend_beta": 0.0001,
+          "damping_trend_phi": 0.9196,
+          "aic": 457.45,
+          "bic": 468.8
+        },
+        "sarima_train": {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": 388.48,
+          "bic": 395.33
+        },
+        "sarima_full": {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            1,
+            7
+          ],
+          "aic": 446.25,
+          "bic": 453.74
+        },
+        "sarima_selected_train_aic": 388.48
+      },
+      "forecast_14d_primary_mean_rm": 209.77,
+      "forecast_14d_primary_range_95_rm": [
+        40.46,
+        374.88
+      ],
+      "forecast_14d_both_methods_mean_rm": {
+        "Damped Holt ETS(A,Ad,N)": 209.77,
+        "SARIMA": 174.71
+      }
+    },
+    "Business": {
+      "primary_method": "Damped Holt ETS(A,Ad,N)",
+      "validation_metrics": {
+        "Seasonal Naive (lag-7)": {
+          "mae_rm": 19.11,
+          "rmse_rm": 23.2,
+          "mape_pct": 0.83,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "Damped Holt ETS(A,Ad,N)": {
+          "mae_rm": 19.07,
+          "rmse_rm": 21.41,
+          "mape_pct": 0.83,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        },
+        "SARIMA": {
+          "mae_rm": 55.53,
+          "rmse_rm": 62.31,
+          "mape_pct": 2.41,
+          "pi80_coverage_pct": 100.0,
+          "pi95_coverage_pct": 100.0
+        }
+      },
+      "model_params": {
+        "ets_train": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.0097,
+          "smoothing_trend_beta": 0.0,
+          "damping_trend_phi": 0.8085,
+          "aic": 436.9,
+          "bic": 447.32
+        },
+        "ets_full": {
+          "spec": "ETS(A,Ad,N)",
+          "smoothing_level_alpha": 0.0001,
+          "smoothing_trend_beta": 0.0,
+          "damping_trend_phi": 0.8135,
+          "aic": 501.63,
+          "bic": 512.98
+        },
+        "sarima_train": {
+          "order": [
+            1,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": 424.57,
+          "bic": 433.13
+        },
+        "sarima_full": {
+          "order": [
+            1,
+            1,
+            2
+          ],
+          "seasonal_order": [
+            1,
+            0,
+            0,
+            7
+          ],
+          "aic": 493.55,
+          "bic": 502.91
+        },
+        "sarima_selected_train_aic": 424.57
+      },
+      "forecast_14d_primary_mean_rm": 2322.9,
+      "forecast_14d_primary_range_95_rm": [
+        2252.77,
+        2393.03
+      ],
+      "forecast_14d_both_methods_mean_rm": {
+        "Damped Holt ETS(A,Ad,N)": 2322.9,
+        "SARIMA": 2295.11
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "Baseline Forecast",
+      "description": "Normal early-booking conditions (Damped Holt ETS(A,Ad,N), ~30.7% Business share)",
+      "mean_14d_rm": 837.06,
+      "min_14d_rm": 831.03,
+      "max_14d_rm": 846.91,
+      "delta_vs_baseline_rm": 0.0,
+      "delta_vs_baseline_pct": 0.0,
+      "budget_100_tickets_rm": 83706.14,
+      "budget_delta_100_tickets_rm": 0.0
+    },
+    {
+      "scenario": "Fuel Surcharge (+10%)",
+      "description": "Proposal primary what-if: uniform +10% jet-fuel surcharge shock across all cabins",
+      "mean_14d_rm": 920.77,
+      "min_14d_rm": 914.14,
+      "max_14d_rm": 931.6,
+      "delta_vs_baseline_rm": 83.71,
+      "delta_vs_baseline_pct": 10.0,
+      "budget_100_tickets_rm": 92076.76,
+      "budget_delta_100_tickets_rm": 8370.61
+    },
+    {
+      "scenario": "Late-Booking Shift (Days 1-15 Premium)",
+      "description": "Compressed booking window applying empirical days 1-15 premium (+28.0%)",
+      "mean_14d_rm": 1071.63,
+      "min_14d_rm": 1063.92,
+      "max_14d_rm": 1084.24,
+      "delta_vs_baseline_rm": 234.57,
+      "delta_vs_baseline_pct": 28.02,
+      "budget_100_tickets_rm": 107163.43,
+      "budget_delta_100_tickets_rm": 23457.29
+    },
+    {
+      "scenario": "Corporate Mix Shift (+10 pp Business)",
+      "description": "Business-class share rises from 30.7% to 40.7%",
+      "mean_14d_rm": 1048.37,
+      "min_14d_rm": 1042.55,
+      "max_14d_rm": 1057.93,
+      "delta_vs_baseline_rm": 211.31,
+      "delta_vs_baseline_pct": 25.24,
+      "budget_100_tickets_rm": 104837.4,
+      "budget_delta_100_tickets_rm": 21131.26
+    },
+    {
+      "scenario": "Early-Bird Economy Promo (-10% Econ)",
+      "description": "10% promotional discount on Economy fares; Business fares unchanged",
+      "mean_14d_rm": 822.53,
+      "min_14d_rm": 816.64,
+      "max_14d_rm": 832.17,
+      "delta_vs_baseline_rm": -14.54,
+      "delta_vs_baseline_pct": -1.74,
+      "budget_100_tickets_rm": 82252.53,
+      "budget_delta_100_tickets_rm": -1453.62
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+date,day_of_week,horizon_day,scenario,projected_rm,delta_vs_baseline_rm,delta_vs_baseline_pct
+2022-04-01,Friday,1,Baseline Forecast,846.91,0.0,0.0
+2022-04-02,Saturday,2,Baseline Forecast,844.58,0.0,0.0
+2022-04-03,Sunday,3,Baseline Forecast,842.53,0.0,0.0
+2022-04-04,Monday,4,Baseline Forecast,840.72,0.0,0.0
+2022-04-05,Tuesday,5,Baseline Forecast,839.12,0.0,0.0
+2022-04-06,Wednesday,6,Baseline Forecast,837.71,0.0,0.0
+2022-04-07,Thursday,7,Baseline Forecast,836.47,0.0,0.0
+2022-04-08,Friday,8,Baseline Forecast,835.37,0.0,0.0
+2022-04-09,Saturday,9,Baseline Forecast,834.4,0.0,0.0
+2022-04-10,Sunday,10,Baseline Forecast,833.55,0.0,0.0
+2022-04-11,Monday,11,Baseline Forecast,832.8,0.0,0.0
+2022-04-12,Tuesday,12,Baseline Forecast,832.13,0.0,0.0
+2022-04-13,Wednesday,13,Baseline Forecast,831.55,0.0,0.0
+2022-04-14,Thursday,14,Baseline Forecast,831.03,0.0,0.0
+2022-04-01,Friday,1,Fuel Surcharge (+10%),931.6,84.69,10.0
+2022-04-02,Saturday,2,Fuel Surcharge (+10%),929.04,84.46,10.0
+2022-04-03,Sunday,3,Fuel Surcharge (+10%),926.78,84.25,10.0
+2022-04-04,Monday,4,Fuel Surcharge (+10%),924.79,84.07,10.0
+2022-04-05,Tuesday,5,Fuel Surcharge (+10%),923.03,83.91,10.0
+2022-04-06,Wednesday,6,Fuel Surcharge (+10%),921.48,83.77,10.0
+2022-04-07,Thursday,7,Fuel Surcharge (+10%),920.11,83.65,10.0
+2022-04-08,Friday,8,Fuel Surcharge (+10%),918.91,83.54,10.0
+2022-04-09,Saturday,9,Fuel Surcharge (+10%),917.84,83.44,10.0
+2022-04-10,Sunday,10,Fuel Surcharge (+10%),916.9,83.35,10.0
+2022-04-11,Monday,11,Fuel Surcharge (+10%),916.08,83.28,10.0
+2022-04-12,Tuesday,12,Fuel Surcharge (+10%),915.35,83.21,10.0
+2022-04-13,Wednesday,13,Fuel Surcharge (+10%),914.7,83.15,10.0
+2022-04-14,Thursday,14,Fuel Surcharge (+10%),914.14,83.1,10.0
+2022-04-01,Friday,1,Late-Booking Shift (Days 1-15 Premium),1084.24,237.33,28.02
+2022-04-02,Saturday,2,Late-Booking Shift (Days 1-15 Premium),1081.26,236.68,28.02
+2022-04-03,Sunday,3,Late-Booking Shift (Days 1-15 Premium),1078.63,236.1,28.02
+2022-04-04,Monday,4,Late-Booking Shift (Days 1-15 Premium),1076.31,235.6,28.02
+2022-04-05,Tuesday,5,Late-Booking Shift (Days 1-15 Premium),1074.27,235.15,28.02
+2022-04-06,Wednesday,6,Late-Booking Shift (Days 1-15 Premium),1072.46,234.75,28.02
+2022-04-07,Thursday,7,Late-Booking Shift (Days 1-15 Premium),1070.87,234.41,28.02
+2022-04-08,Friday,8,Late-Booking Shift (Days 1-15 Premium),1069.47,234.1,28.02
+2022-04-09,Saturday,9,Late-Booking Shift (Days 1-15 Premium),1068.23,233.83,28.02
+2022-04-10,Sunday,10,Late-Booking Shift (Days 1-15 Premium),1067.14,233.59,28.02
+2022-04-11,Monday,11,Late-Booking Shift (Days 1-15 Premium),1066.18,233.38,28.02
+2022-04-12,Tuesday,12,Late-Booking Shift (Days 1-15 Premium),1065.33,233.19,28.02
+2022-04-13,Wednesday,13,Late-Booking Shift (Days 1-15 Premium),1064.58,233.03,28.02
+2022-04-14,Thursday,14,Late-Booking Shift (Days 1-15 Premium),1063.92,232.88,28.02
+2022-04-01,Friday,1,Corporate Mix Shift (+10 pp Business),1057.93,211.02,24.92
+2022-04-02,Saturday,2,Corporate Mix Shift (+10 pp Business),1055.66,211.08,24.99
+2022-04-03,Sunday,3,Corporate Mix Shift (+10 pp Business),1053.66,211.14,25.06
+2022-04-04,Monday,4,Corporate Mix Shift (+10 pp Business),1051.9,211.19,25.12
+2022-04-05,Tuesday,5,Corporate Mix Shift (+10 pp Business),1050.35,211.24,25.17
+2022-04-06,Wednesday,6,Corporate Mix Shift (+10 pp Business),1048.99,211.28,25.22
+2022-04-07,Thursday,7,Corporate Mix Shift (+10 pp Business),1047.79,211.32,25.26
+2022-04-08,Friday,8,Corporate Mix Shift (+10 pp Business),1046.73,211.36,25.3
+2022-04-09,Saturday,9,Corporate Mix Shift (+10 pp Business),1045.79,211.39,25.33
+2022-04-10,Sunday,10,Corporate Mix Shift (+10 pp Business),1044.97,211.42,25.36
+2022-04-11,Monday,11,Corporate Mix Shift (+10 pp Business),1044.25,211.45,25.39
+2022-04-12,Tuesday,12,Corporate Mix Shift (+10 pp Business),1043.61,211.48,25.41
+2022-04-13,Wednesday,13,Corporate Mix Shift (+10 pp Business),1043.05,211.5,25.43
+2022-04-14,Thursday,14,Corporate Mix Shift (+10 pp Business),1042.55,211.52,25.45
+2022-04-01,Friday,1,Early-Bird Economy Promo (-10% Econ),832.17,-14.74,-1.74
+2022-04-02,Saturday,2,Early-Bird Economy Promo (-10% Econ),829.88,-14.7,-1.74
+2022-04-03,Sunday,3,Early-Bird Economy Promo (-10% Econ),827.87,-14.66,-1.74
+2022-04-04,Monday,4,Early-Bird Economy Promo (-10% Econ),826.09,-14.62,-1.74
+2022-04-05,Tuesday,5,Early-Bird Economy Promo (-10% Econ),824.53,-14.59,-1.74
+2022-04-06,Wednesday,6,Early-Bird Economy Promo (-10% Econ),823.15,-14.56,-1.74
+2022-04-07,Thursday,7,Early-Bird Economy Promo (-10% Econ),821.93,-14.53,-1.74
+2022-04-08,Friday,8,Early-Bird Economy Promo (-10% Econ),820.86,-14.51,-1.74
+2022-04-09,Saturday,9,Early-Bird Economy Promo (-10% Econ),819.92,-14.48,-1.74
+2022-04-10,Sunday,10,Early-Bird Economy Promo (-10% Econ),819.09,-14.46,-1.73
+2022-04-11,Monday,11,Early-Bird Economy Promo (-10% Econ),818.36,-14.44,-1.73
+2022-04-12,Tuesday,12,Early-Bird Economy Promo (-10% Econ),817.71,-14.42,-1.73
+2022-04-13,Wednesday,13,Early-Bird Economy Promo (-10% Econ),817.14,-14.41,-1.73
+2022-04-14,Thursday,14,Early-Bird Economy Promo (-10% Econ),816.64,-14.39,-1.73
