@@ -1,0 +1,169 @@
+{
+  "id": "E6",
+  "area": "Tuning",
+  "change": "Grid search on XGBoost",
+  "mape_mean": 6.89283623007466,
+  "mape_std": 0.06375424797881533,
+  "r2_mean": 0.9874344169609014,
+  "r2_std": 0.00012078556914366922,
+  "mae_rm_mean": 49.504990716129264,
+  "fold_mape": [
+    6.814491448662921,
+    6.9758416630977065,
+    6.9230354421284765,
+    6.84615726065508,
+    6.904655335829117
+  ],
+  "by_class": {
+    "All": {
+      "mape": 6.892836249484173,
+      "r2": 0.9874343107954784,
+      "mae_rm": 49.504990343243634
+    },
+    "Economy": {
+      "mape": 8.20264515696397,
+      "r2": 0.8750088799696691,
+      "mae_rm": 26.973958558347885
+    },
+    "Business": {
+      "mape": 3.99729497870429,
+      "r2": 0.8992189950356078,
+      "mae_rm": 99.31342578284264
+    }
+  },
+  "fit_s": 23.18266386000032,
+  "predict_us_per_row": 11.514565512532355,
+  "spec": {
+    "model": "xgb",
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 14,
+      "min_child_weight": 1,
+      "n_estimators": 600
+    },
+    "log": true,
+    "features": null
+  },
+  "search": {
+    "method": "grid",
+    "space": "{\"max_depth\": [10, 12, 14], \"n_estimators\": [300, 600], \"min_child_weight\": [1, 5], \"learning_rate\": [0.1]}",
+    "trials": 12,
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 14,
+      "min_child_weight": 1,
+      "n_estimators": 600
+    },
+    "best_search_mape": 6.9044561846297015,
+    "history": [
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "min_child_weight": 1,
+          "n_estimators": 300
+        },
+        "mape": 8.269820042189044
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "min_child_weight": 1,
+          "n_estimators": 600
+        },
+        "mape": 7.418728933193884
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "min_child_weight": 5,
+          "n_estimators": 300
+        },
+        "mape": 8.334190084441563
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "min_child_weight": 5,
+          "n_estimators": 600
+        },
+        "mape": 7.554149998840148
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 12,
+          "min_child_weight": 1,
+          "n_estimators": 300
+        },
+        "mape": 7.242456251087951
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 12,
+          "min_child_weight": 1,
+          "n_estimators": 600
+        },
+        "mape": 6.924072342432146
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 12,
+          "min_child_weight": 5,
+          "n_estimators": 300
+        },
+        "mape": 7.430717885903598
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 12,
+          "min_child_weight": 5,
+          "n_estimators": 600
+        },
+        "mape": 7.116479546206816
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 14,
+          "min_child_weight": 1,
+          "n_estimators": 300
+        },
+        "mape": 6.947018960923539
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 14,
+          "min_child_weight": 1,
+          "n_estimators": 600
+        },
+        "mape": 6.9044561846297015
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 14,
+          "min_child_weight": 5,
+          "n_estimators": 300
+        },
+        "mape": 7.11403185047526
+      },
+      {
+        "params": {
+          "learning_rate": 0.1,
+          "max_depth": 14,
+          "min_child_weight": 5,
+          "n_estimators": 600
+        },
+        "mape": 7.062257945959007
+      }
+    ]
+  }
+}

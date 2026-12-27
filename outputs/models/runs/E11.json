@@ -1,0 +1,69 @@
+{
+  "id": "E11",
+  "area": "Combining",
+  "change": "Stacking of tree, forest and XGBoost with a ridge model on top",
+  "mape_mean": 6.609388460302471,
+  "mape_std": 0.056477144222737544,
+  "r2_mean": 0.987819701993838,
+  "r2_std": 0.00012806638786922342,
+  "mae_rm_mean": 47.645468081903616,
+  "fold_mape": [
+    6.552481537371417,
+    6.683360634662068,
+    6.65204429297427,
+    6.56460198750626,
+    6.594453848998332
+  ],
+  "by_class": {
+    "All": {
+      "mape": 6.609388531371556,
+      "r2": 0.9878194015607779,
+      "mae_rm": 47.64546870662013
+    },
+    "Economy": {
+      "mape": 7.901215157763161,
+      "r2": 0.8757002737276618,
+      "mae_rm": 26.415117706675005
+    },
+    "Business": {
+      "mape": 3.7535999579021526,
+      "r2": 0.902887080247353,
+      "mae_rm": 94.57854204459666
+    }
+  },
+  "fit_s": 101.44856853999991,
+  "predict_us_per_row": 13.751283930671464,
+  "spec": {
+    "model": "stack",
+    "params": {
+      "members": [
+        [
+          "tree",
+          {
+            "max_depth": null,
+            "min_samples_leaf": 2
+          }
+        ],
+        [
+          "forest",
+          {
+            "n_estimators": 60,
+            "max_depth": null,
+            "min_samples_leaf": 2
+          }
+        ],
+        [
+          "xgb",
+          {
+            "learning_rate": 0.1,
+            "max_depth": 14,
+            "min_child_weight": 1,
+            "n_estimators": 600
+          }
+        ]
+      ]
+    },
+    "log": true,
+    "features": null
+  }
+}
