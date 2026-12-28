@@ -1,0 +1,10 @@
+,mean_abs_shap_log_price
+class,0.9129
+days_left,0.2006
+duration,0.1334
+airline,0.1073
+source_city,0.0558
+destination_city,0.0502
+arrival_time,0.0201
+departure_time,0.0175
+stops,0.017

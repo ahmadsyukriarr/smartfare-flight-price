@@ -1,0 +1,13 @@
+{
+  "run": "E6",
+  "rule": "Saved model under 100 MB and one prediction under 200 ms. Then the lowest MAPE on unseen flights. Models within one fold standard deviation of the lowest count as tied, and the tie goes to the lowest MAPE on random folds.",
+  "within_limits": [
+    "E2",
+    "E6",
+    "E7"
+  ],
+  "tied_on_unseen_flights": [
+    "E6",
+    "E7"
+  ]
+}

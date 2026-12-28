@@ -1,0 +1,7 @@
+id,model,mape_random_folds,mape_unseen_flights,std_unseen_flights,r2_random_folds,r2_unseen_flights,economy_mape_unseen,business_mape_unseen
+M2,Linear Regression,42.834,43.103,0.886,0.91,0.908,53.865,19.312
+M4,Decision Tree (default settings),7.771,20.757,0.983,0.976,0.911,23.09,15.598
+E2,Grid search on Decision Tree,7.491,19.651,0.797,0.98,0.921,21.82,14.854
+E4,Random Forest: 60 trees with the current tree settings,6.903,16.485,1.039,0.986,0.938,17.795,13.586
+E6,Grid search on XGBoost,6.893,16.886,0.947,0.987,0.94,18.306,13.745
+E7,Optuna on XGBoost,7.095,16.186,0.967,0.988,0.944,17.49,13.303

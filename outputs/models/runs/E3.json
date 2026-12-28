@@ -1,0 +1,277 @@
+{
+  "id": "E3",
+  "area": "Tuning",
+  "change": "Optuna on Decision Tree",
+  "mape_mean": 7.522283159493878,
+  "mape_std": 0.05065312022499208,
+  "r2_mean": 0.9800784175637889,
+  "r2_std": 0.00015716258524917426,
+  "mae_rm_mean": 52.70520570123022,
+  "fold_mape": [
+    7.467288453538402,
+    7.508562314904841,
+    7.605449301430915,
+    7.518882660148796,
+    7.511233067446434
+  ],
+  "by_class": {
+    "All": {
+      "mape": 7.522282873324554,
+      "r2": 0.9800781704506287,
+      "mae_rm": 52.70520500019064
+    },
+    "Economy": {
+      "mape": 9.179266484012889,
+      "r2": 0.7964736441553599,
+      "mae_rm": 31.060146825720505
+    },
+    "Business": {
+      "mape": 3.859256608687577,
+      "r2": 0.8412105061828077,
+      "mae_rm": 100.55505461924788
+    }
+  },
+  "fit_s": 1.2662435600006574,
+  "predict_us_per_row": 1.8329719892263705,
+  "spec": {
+    "model": "tree",
+    "params": {
+      "max_depth": 32,
+      "min_samples_leaf": 2,
+      "min_samples_split": 3,
+      "max_features": 0.9498850720832305
+    },
+    "log": true,
+    "features": null
+  },
+  "search": {
+    "method": "optuna",
+    "space": "max_depth 10-40, min_samples_leaf 1-20, min_samples_split 2-40, max_features 0.5-1.0",
+    "trials": 24,
+    "best_params": {
+      "max_depth": 32,
+      "min_samples_leaf": 2,
+      "min_samples_split": 3,
+      "max_features": 0.9498850720832305
+    },
+    "best_search_mape": 7.5271000232913865,
+    "history": [
+      {
+        "params": {
+          "max_depth": 21,
+          "min_samples_leaf": 20,
+          "min_samples_split": 30,
+          "max_features": 0.7993292420985183
+        },
+        "mape": 10.838144031538087
+      },
+      {
+        "params": {
+          "max_depth": 14,
+          "min_samples_leaf": 4,
+          "min_samples_split": 4,
+          "max_features": 0.9330880728874675
+        },
+        "mape": 13.304032633063123
+      },
+      {
+        "params": {
+          "max_depth": 28,
+          "min_samples_leaf": 15,
+          "min_samples_split": 2,
+          "max_features": 0.9849549260809971
+        },
+        "mape": 9.494932695644165
+      },
+      {
+        "params": {
+          "max_depth": 35,
+          "min_samples_leaf": 5,
+          "min_samples_split": 9,
+          "max_features": 0.5917022549267169
+        },
+        "mape": 8.497134149145035
+      },
+      {
+        "params": {
+          "max_depth": 19,
+          "min_samples_leaf": 11,
+          "min_samples_split": 18,
+          "max_features": 0.645614570099021
+        },
+        "mape": 11.16761226695815
+      },
+      {
+        "params": {
+          "max_depth": 28,
+          "min_samples_leaf": 3,
+          "min_samples_split": 13,
+          "max_features": 0.6831809216468459
+        },
+        "mape": 8.339563451732566
+      },
+      {
+        "params": {
+          "max_depth": 24,
+          "min_samples_leaf": 16,
+          "min_samples_split": 9,
+          "max_features": 0.7571172192068059
+        },
+        "mape": 10.19480750515124
+      },
+      {
+        "params": {
+          "max_depth": 28,
+          "min_samples_leaf": 1,
+          "min_samples_split": 25,
+          "max_features": 0.5852620618436457
+        },
+        "mape": 8.887329719414598
+      },
+      {
+        "params": {
+          "max_depth": 12,
+          "min_samples_leaf": 19,
+          "min_samples_split": 39,
+          "max_features": 0.9041986740582306
+        },
+        "mape": 14.653561914414515
+      },
+      {
+        "params": {
+          "max_depth": 19,
+          "min_samples_leaf": 2,
+          "min_samples_split": 28,
+          "max_features": 0.7200762468698007
+        },
+        "mape": 10.83454758632242
+      },
+      {
+        "params": {
+          "max_depth": 38,
+          "min_samples_leaf": 14,
+          "min_samples_split": 34,
+          "max_features": 0.8779255593716639
+        },
+        "mape": 9.503091076440159
+      },
+      {
+        "params": {
+          "max_depth": 38,
+          "min_samples_leaf": 3,
+          "min_samples_split": 2,
+          "max_features": 0.5656017423901246
+        },
+        "mape": 8.10983781344445
+      },
+      {
+        "params": {
+          "max_depth": 34,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "max_features": 0.6986361159963979
+        },
+        "mape": 7.820614282674453
+      },
+      {
+        "params": {
+          "max_depth": 36,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "max_features": 0.8700038614311315
+        },
+        "mape": 8.135660814739062
+      },
+      {
+        "params": {
+          "max_depth": 39,
+          "min_samples_leaf": 9,
+          "min_samples_split": 8,
+          "max_features": 0.8184066834059361
+        },
+        "mape": 8.843955540264377
+      },
+      {
+        "params": {
+          "max_depth": 28,
+          "min_samples_leaf": 3,
+          "min_samples_split": 2,
+          "max_features": 0.7900133253918296
+        },
+        "mape": 7.964452952372873
+      },
+      {
+        "params": {
+          "max_depth": 30,
+          "min_samples_leaf": 4,
+          "min_samples_split": 13,
+          "max_features": 0.8432129553281792
+        },
+        "mape": 8.124765658291919
+      },
+      {
+        "params": {
+          "max_depth": 21,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "max_features": 0.7479843011038533
+        },
+        "mape": 9.766877681589973
+      },
+      {
+        "params": {
+          "max_depth": 31,
+          "min_samples_leaf": 1,
+          "min_samples_split": 4,
+          "max_features": 0.9250497260104695
+        },
+        "mape": 7.627026687017628
+      },
+      {
+        "params": {
+          "max_depth": 40,
+          "min_samples_leaf": 2,
+          "min_samples_split": 10,
+          "max_features": 0.9069564258627323
+        },
+        "mape": 7.715220950670272
+      },
+      {
+        "params": {
+          "max_depth": 32,
+          "min_samples_leaf": 1,
+          "min_samples_split": 3,
+          "max_features": 0.9085772612317018
+        },
+        "mape": 7.655696118967938
+      },
+      {
+        "params": {
+          "max_depth": 32,
+          "min_samples_leaf": 2,
+          "min_samples_split": 3,
+          "max_features": 0.9498850720832305
+        },
+        "mape": 7.5271000232913865
+      },
+      {
+        "params": {
+          "max_depth": 34,
+          "min_samples_leaf": 1,
+          "min_samples_split": 8,
+          "max_features": 0.9745247627959853
+        },
+        "mape": 7.595623286499438
+      },
+      {
+        "params": {
+          "max_depth": 24,
+          "min_samples_leaf": 1,
+          "min_samples_split": 5,
+          "max_features": 0.9629960349075699
+        },
+        "mape": 8.472573998277136
+      }
+    ]
+  }
+}
