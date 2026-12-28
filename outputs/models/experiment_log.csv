@@ -1,0 +1,12 @@
+id,area,single_change,compared_with,cv_mape_mean,cv_mape_std,cv_r2_mean,mae_rm,change_in_mape,folds_better,train_time_s,kept
+E1,Target,"Predict log price, then convert back",M4,7.63,0.08,0.976,53.307,-0.141,4,1.5,Yes
+E2,Tuning,Grid search on Decision Tree,E1,7.491,0.07,0.98,52.489,-0.139,5,1.437,Yes
+E3,Tuning,Optuna on Decision Tree,E2,7.522,0.051,0.98,52.705,0.032,1,1.266,No
+E4,Combining,Random Forest: 60 trees with the current tree settings,E2,6.903,0.039,0.986,49.119,-0.588,5,9.241,Yes
+E5,Combining,XGBoost with default settings,E4,12.622,0.064,0.971,94.293,5.719,0,1.008,No
+E6,Tuning,Grid search on XGBoost,E4,6.893,0.064,0.987,49.505,-0.01,3,23.183,No
+E7,Tuning,Optuna on XGBoost,E4,7.095,0.035,0.988,50.376,0.192,0,9.791,No
+E8,Features,Mutual information: keep top 30,E4,6.984,0.035,0.986,49.543,0.081,0,8.023,No
+E9,Features,RFE: keep top 30,E4,6.943,0.05,0.986,49.283,0.04,0,9.04,No
+E10,Features,PCA: replace inputs with 25 components,E4,7.899,0.051,0.983,55.139,0.996,0,61.085,No
+E11,Combining,"Stacking of tree, forest and XGBoost with a ridge model on top",E4,6.609,0.056,0.988,47.645,-0.294,5,101.449,Yes

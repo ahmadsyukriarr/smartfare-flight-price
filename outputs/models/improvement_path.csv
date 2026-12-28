@@ -1,0 +1,8 @@
+id,step,mape
+M0,Mean price,238.273
+M4,Decision Tree,7.771
+E1,"Predict log price, then convert back",7.63
+E2,Grid search on Decision Tree,7.491
+E4,Random Forest: 60 trees with the current tree settings,6.903
+E11,"Stacking of tree, forest and XGBoost with a ridge model on top",6.609
+Final,"E6, chosen by the selection rule",6.893

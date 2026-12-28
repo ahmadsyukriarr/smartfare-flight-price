@@ -1,0 +1,27 @@
+{
+  "ticket": {
+    "duration": 17.42,
+    "days_left": 4,
+    "stops": "one",
+    "airline": "Vistara",
+    "source_city": "Bangalore",
+    "departure_time": "Evening",
+    "arrival_time": "Morning",
+    "destination_city": "Chennai",
+    "class": "Economy"
+  },
+  "actual_rm": 489.19,
+  "predicted_rm": 556.85,
+  "base_rm": 506.27,
+  "effect_pct": {
+    "class": -44.5,
+    "days_left": 69.3,
+    "airline": 14.1,
+    "duration": 12.0,
+    "destination_city": -3.0,
+    "source_city": -2.8,
+    "stops": -1.6,
+    "arrival_time": -1.0,
+    "departure_time": -0.3
+  }
+}

@@ -1,0 +1,11 @@
+duration,days_left,stops,airline,source_city,departure_time,arrival_time,destination_city,class,actual_rm,predicted_rm,ape
+12.33,2,one,GO_FIRST,Mumbai,Morning,Night,Bangalore,Economy,229.13,762.77,232.9
+5.83,1,one,Indigo,Bangalore,Morning,Afternoon,Mumbai,Economy,335.11,1108.13,230.67
+13.67,3,one,GO_FIRST,Mumbai,Night,Morning,Hyderabad,Economy,191.4,596.06,211.42
+4.25,44,one,Indigo,Mumbai,Morning,Afternoon,Hyderabad,Economy,214.13,660.03,208.24
+5.83,17,one,Air_India,Mumbai,Morning,Evening,Chennai,Economy,233.89,662.42,183.22
+12.92,3,one,GO_FIRST,Hyderabad,Morning,Night,Mumbai,Economy,199.93,560.19,180.19
+2.75,34,zero,Indigo,Chennai,Evening,Night,Delhi,Economy,143.3,390.59,172.56
+7.0,9,one,AirAsia,Kolkata,Evening,Night,Bangalore,Economy,204.56,557.44,172.51
+4.83,45,one,Indigo,Hyderabad,Evening,Night,Chennai,Economy,69.29,187.34,170.35
+9.5,13,one,GO_FIRST,Mumbai,Afternoon,Late_Night,Hyderabad,Economy,191.4,515.08,169.11
