@@ -1,0 +1,10 @@
+segment,model,is_primary,mae_rm,rmse_rm,mape_pct,pi80_coverage_pct,pi95_coverage_pct
+Overall,Seasonal Naive (lag-7),False,14.85,17.2,1.74,100.0,100.0
+Overall,"Damped Holt ETS(A,Ad,N)",True,9.03,12.54,1.07,100.0,100.0
+Overall,SARIMA,False,32.53,35.49,3.81,100.0,100.0
+Economy,Seasonal Naive (lag-7),False,10.1,13.74,4.63,100.0,100.0
+Economy,"Damped Holt ETS(A,Ad,N)",True,4.48,5.43,2.06,100.0,100.0
+Economy,SARIMA,False,38.56,42.22,18.08,100.0,100.0
+Business,Seasonal Naive (lag-7),False,19.11,23.2,0.83,100.0,100.0
+Business,"Damped Holt ETS(A,Ad,N)",True,19.07,21.41,0.83,100.0,100.0
+Business,SARIMA,False,55.53,62.31,2.41,100.0,100.0

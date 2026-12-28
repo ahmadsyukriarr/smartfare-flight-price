@@ -1,0 +1,57 @@
+{
+  "all_49_days": {
+    "mean_rm": 837.06,
+    "day14_80_low": 616.23,
+    "day14_80_high": 1045.84,
+    "past_weeks": [
+      {
+        "validated_on": "days 36-42",
+        "mape_pct": 1.88,
+        "days_inside_80": 7,
+        "days_inside_95": 7
+      },
+      {
+        "validated_on": "days 43-49",
+        "mape_pct": 1.07,
+        "days_inside_80": 7,
+        "days_inside_95": 7
+      }
+    ]
+  },
+  "days_16_to_49": {
+    "mean_rm": 855.22,
+    "day14_80_low": 839.54,
+    "day14_80_high": 867.32,
+    "past_weeks": [
+      {
+        "validated_on": "days 36-42",
+        "mape_pct": 0.93,
+        "days_inside_80": 5,
+        "days_inside_95": 7
+      },
+      {
+        "validated_on": "days 43-49",
+        "mape_pct": 1.81,
+        "days_inside_80": 3,
+        "days_inside_95": 6
+      }
+    ]
+  },
+  "mape_when_fares_are_divided_by_their_mean": [
+    {
+      "validated_on": "days 29-35",
+      "Damped Holt": 8.61,
+      "SARIMA": 3.92
+    },
+    {
+      "validated_on": "days 36-42",
+      "Damped Holt": 5.38,
+      "SARIMA": 2.9
+    },
+    {
+      "validated_on": "days 43-49",
+      "Damped Holt": 1.58,
+      "SARIMA": 3.53
+    }
+  ]
+}

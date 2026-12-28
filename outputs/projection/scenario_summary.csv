@@ -1,0 +1,6 @@
+scenario,description,mean_14d_rm,min_14d_rm,max_14d_rm,delta_vs_baseline_rm,delta_vs_baseline_pct,budget_100_tickets_rm,budget_delta_100_tickets_rm
+Baseline Forecast,"Normal early-booking conditions (Damped Holt ETS(A,Ad,N), ~30.7% Business share)",837.06,831.03,846.91,0.0,0.0,83706.14,0.0
+Fuel Surcharge (+10%),Proposal primary what-if: uniform +10% jet-fuel surcharge shock across all cabins,920.77,914.14,931.6,83.71,10.0,92076.76,8370.61
+Late-Booking Shift (Days 1-15 Premium),Compressed booking window applying empirical days 1-15 premium (+28.0%),1071.63,1063.92,1084.24,234.57,28.02,107163.43,23457.29
+Corporate Mix Shift (+10 pp Business),Business-class share rises from 30.7% to 40.7%,1048.37,1042.55,1057.93,211.31,25.24,104837.4,21131.26
+Early-Bird Economy Promo (-10% Econ),10% promotional discount on Economy fares; Business fares unchanged,822.53,816.64,832.17,-14.54,-1.74,82252.53,-1453.62
