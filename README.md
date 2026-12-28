@@ -5,7 +5,7 @@
 CCS4600 Data Mining Mini Project · Group 11 · Universiti Putra Malaysia · 2026
 
 - **Notebook with outputs (Google Colab):** https://colab.research.google.com/drive/1Z7I51SMMbwC_Jpk655t63YhT3NQDQ2Kg
-- **Dashboard:** [add the Streamlit link]
+- **Dashboard (Streamlit):** https://smartfare-flight-price-group11.streamlit.app/
 
 ## Team
 
@@ -123,7 +123,21 @@ smartfare-flight-price/
 - **Prediction:** Linear Regression, Decision Tree, KNN, Random Forest, XGBoost, Stacking; Grid Search and Optuna tuning; 5-fold CV; SHAP
 - **Projection:** Damped Holt and SARIMA on the daily average fare; 14-day projection with 80% range; +10% fuel scenario
 
-Exact library versions are in `requirements.txt`.
+## Libraries
+
+| Library | Used for |
+|---|---|
+| [pandas](https://pandas.pydata.org), [NumPy](https://numpy.org) | Loading, cleaning and summarising the data |
+| [scikit-learn](https://scikit-learn.org) (Pedregosa et al., 2011) | Pipeline, models, cross-validation, Grid Search, feature selection |
+| [XGBoost](https://xgboost.readthedocs.io) (Chen & Guestrin, 2016) | Final model |
+| [Optuna](https://optuna.org) (Akiba et al., 2019) | Tuning |
+| [SHAP](https://shap.readthedocs.io) (Lundberg & Lee, 2017) | Explaining the final model |
+| [statsmodels](https://www.statsmodels.org) | Damped Holt and SARIMA |
+| [Matplotlib](https://matplotlib.org) | Charts in the report |
+| [Streamlit](https://streamlit.io), [Plotly](https://plotly.com/python/) | Dashboard |
+| [joblib](https://joblib.readthedocs.io), [pytest](https://docs.pytest.org) | Saving the model, running the tests |
+
+Exact versions are in `requirements.txt`. Full references for the cited papers are in the report.
 
 ## Team rules
 
