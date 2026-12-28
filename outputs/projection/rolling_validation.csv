@@ -1,0 +1,37 @@
+segment,validated_on,method,mape_pct
+Overall,days 29-35,Repeat last week,1.39
+Overall,days 29-35,Damped Holt,3.74
+Overall,days 29-35,Holt-Winters (weekly),8.74
+Overall,days 29-35,SARIMA,3.81
+Overall,days 36-42,Repeat last week,0.82
+Overall,days 36-42,Damped Holt,1.88
+Overall,days 36-42,Holt-Winters (weekly),5.44
+Overall,days 36-42,SARIMA,3.0
+Overall,days 43-49,Repeat last week,1.74
+Overall,days 43-49,Damped Holt,1.07
+Overall,days 43-49,Holt-Winters (weekly),2.68
+Overall,days 43-49,SARIMA,3.81
+Economy,days 29-35,Repeat last week,4.57
+Economy,days 29-35,Damped Holt,5.7
+Economy,days 29-35,Holt-Winters (weekly),8.38
+Economy,days 29-35,SARIMA,3.97
+Economy,days 36-42,Repeat last week,4.17
+Economy,days 36-42,Damped Holt,4.02
+Economy,days 36-42,Holt-Winters (weekly),4.69
+Economy,days 36-42,SARIMA,8.21
+Economy,days 43-49,Repeat last week,4.63
+Economy,days 43-49,Damped Holt,2.06
+Economy,days 43-49,Holt-Winters (weekly),7.04
+Economy,days 43-49,SARIMA,18.08
+Business,days 29-35,Repeat last week,0.55
+Business,days 29-35,Damped Holt,0.67
+Business,days 29-35,Holt-Winters (weekly),0.62
+Business,days 29-35,SARIMA,2.22
+Business,days 36-42,Repeat last week,0.4
+Business,days 36-42,Damped Holt,0.59
+Business,days 36-42,Holt-Winters (weekly),0.46
+Business,days 36-42,SARIMA,1.68
+Business,days 43-49,Repeat last week,0.83
+Business,days 43-49,Damped Holt,0.83
+Business,days 43-49,Holt-Winters (weekly),0.81
+Business,days 43-49,SARIMA,2.41

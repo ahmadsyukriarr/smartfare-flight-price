@@ -1,0 +1,181 @@
+{
+  "exchange_rate": {
+    "inr_to_myr": 0.044909,
+    "reference_date": "2026-12-23",
+    "note": "Confirm fixed rate and date with Project Lead before W9/W12 freeze."
+  },
+  "file_audits": {
+    "clean": {
+      "file": "Clean_Dataset.csv",
+      "rows": 300153,
+      "cols": 12,
+      "columns": [
+        "Unnamed: 0",
+        "airline",
+        "flight",
+        "source_city",
+        "departure_time",
+        "stops",
+        "arrival_time",
+        "destination_city",
+        "class",
+        "duration",
+        "days_left",
+        "price"
+      ],
+      "missing_total": 0,
+      "duplicate_rows": 0
+    },
+    "economy": {
+      "file": "economy.csv",
+      "rows": 206774,
+      "cols": 11,
+      "columns": [
+        "date",
+        "airline",
+        "ch_code",
+        "num_code",
+        "dep_time",
+        "from",
+        "time_taken",
+        "stop",
+        "arr_time",
+        "to",
+        "price"
+      ],
+      "missing_total": 0,
+      "duplicate_rows": 2
+    },
+    "business": {
+      "file": "business.csv",
+      "rows": 93487,
+      "cols": 11,
+      "columns": [
+        "date",
+        "airline",
+        "ch_code",
+        "num_code",
+        "dep_time",
+        "from",
+        "time_taken",
+        "stop",
+        "arr_time",
+        "to",
+        "price"
+      ],
+      "missing_total": 0,
+      "duplicate_rows": 0
+    }
+  },
+  "date_verification": {
+    "clean_days": 49,
+    "clean_date_min": "2022-02-11",
+    "clean_date_max": "2022-03-31",
+    "raw_days": 49,
+    "raw_date_min": "2022-02-11",
+    "raw_date_max": "2022-03-31",
+    "exact_date_match": true,
+    "total_row_delta_raw_minus_clean": 108,
+    "max_abs_daily_mean_inr_diff": 30.45212081529462
+  },
+  "split": {
+    "train_rows": 42,
+    "train_range": [
+      "2022-02-11",
+      "2022-03-24"
+    ],
+    "val_rows": 7,
+    "val_range": [
+      "2022-03-25",
+      "2022-03-31"
+    ]
+  },
+  "class_mix": {
+    "daily_flights_min": 1927,
+    "daily_flights_max": 6633,
+    "business_share_min": 0.138,
+    "business_share_max": 0.3529,
+    "business_share_std": 0.0285,
+    "day1_business_share": 0.138,
+    "day1_n_flights": 1927
+  },
+  "late_booking_spike": {
+    "baseline_days_left_20_49_mean_rm": {
+      "overall": 871.02,
+      "economy": 226.47,
+      "business": 2325.73
+    },
+    "peak_overall_day": {
+      "date": "2022-02-12",
+      "days_left": 2,
+      "mean_rm": 1356.76
+    },
+    "peak_economy_day": {
+      "date": "2022-02-11",
+      "days_left": 1,
+      "mean_rm": 656.26
+    },
+    "days_left_overall_ge_20pct_above_baseline": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "days_left_economy_ge_20pct_above_baseline": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "steepest_single_day_drop": {
+      "date": "2022-02-14",
+      "days_left": 4,
+      "dod_pct_change": -11.2
+    }
+  },
+  "seasonality_and_stationarity": {
+    "acf_lag1": 0.8605,
+    "acf_lag7": 0.4273,
+    "acf_lag14": -0.0289,
+    "adf_raw_stat": -2.6913,
+    "adf_raw_pvalue": 0.075562,
+    "adf_diff1_stat": -2.5139,
+    "adf_diff1_pvalue": 0.112123,
+    "dow_mean_rm_all_49d": {
+      "Monday": 937.35,
+      "Tuesday": 929.85,
+      "Wednesday": 929.7,
+      "Thursday": 927.91,
+      "Friday": 940.74,
+      "Saturday": 990.6,
+      "Sunday": 982.01
+    },
+    "dow_mean_rm_stable_days20_49": {
+      "Monday": 868.96,
+      "Tuesday": 856.0,
+      "Wednesday": 876.25,
+      "Thursday": 865.56,
+      "Friday": 877.9,
+      "Saturday": 875.32,
+      "Sunday": 877.2
+    }
+  }
+}
