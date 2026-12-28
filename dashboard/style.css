@@ -1,0 +1,67 @@
+/* What the theme in .streamlit/config.toml can't do: the paper, the framed page, the menu and small feedback. */
+:root { --ease: cubic-bezier(0.23, 1, 0.32, 1); --frame: #162768; --blue: #1D348A; --ink: #11162B; --muted: #4A5068; --line: #C9CDD9; }
+::selection { background: var(--blue); color: #fff; }
+[data-testid="stApp"], [data-testid="stSidebar"] { background: #F0F0EF url(app/static/paper.jpg); }
+[data-testid="stApp"] { accent-color: var(--blue); caret-color: var(--blue); scrollbar-color: #9BA4C2 transparent; }
+[data-testid="stHeader"] { background: transparent; }
+
+/* The page sits in the proposal's thin navy frame, with one asterisk on its top edge. */
+[data-testid="stMainBlockContainer"] {
+  position: relative; width: calc(100% - 2.75rem); max-width: 1360px; margin: 1.9rem 1.5rem 2.5rem 1.25rem; padding: 2.1rem 2.5rem 2.25rem;
+  border: 1.5px solid var(--frame); border-radius: 26px;
+}
+[data-testid="stMainBlockContainer"]::before {
+  content: ""; position: absolute; top: -20px; left: calc(50% - 20px); width: 40px; height: 40px; background: url(app/static/mark.svg) center / contain no-repeat;
+}
+[data-testid="stMain"] h1 { letter-spacing: -0.022em; line-height: 1.1; padding: 0 0 0.9rem; text-wrap: balance; }
+[data-testid="stMain"] h3 { font-family: Figtree, sans-serif; font-size: 1.125rem; font-weight: 650; padding: 0; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted) !important; opacity: 1; margin: 0; }
+[data-testid="stMetricLabel"] p { white-space: normal; }
+[data-testid="stMetricValue"], [data-testid="stMetricDelta"] { font-variant-numeric: tabular-nums; }
+
+/* Menu */
+[data-testid="stSidebarLogo"] { height: 2.6rem; max-width: 100%; margin: 0; }
+.st-key-view, .st-key-view [data-testid="stRadio"], .st-key-view [data-testid="stRadioGroup"], .st-key-view [data-testid="stRadioGroup"] > div { width: 100%; }
+.st-key-view [data-testid="stRadioGroup"] { gap: 0.25rem; }
+.st-key-view [data-testid="stRadioOption"] { width: 100%; margin: 0; padding: 0.6rem 0.95rem; border-radius: 999px; cursor: pointer; transition: background-color 160ms ease, transform 140ms var(--ease); }
+.st-key-view [data-testid="stRadioOption"] > div > div:first-child:not(:last-child) { display: none; }
+.st-key-view [data-testid="stRadioOption"] p { font-weight: 550; }
+.st-key-view [data-testid="stRadioOption"][data-selected="true"] { background: var(--frame); }
+.st-key-view [data-testid="stRadioOption"][data-selected="true"] * { color: #fff; }
+.st-key-view [data-testid="stRadioOption"][data-focus-visible] { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* Key numbers: one ruled row, no boxes */
+.st-key-stats { border-block: 1px solid var(--line); padding: 0.9rem 0; margin-bottom: 0.5rem; }
+.st-key-ticket { background: rgb(255 255 255 / 0.55); }
+.st-key-range [data-testid="stMetricValue"] { font-size: 1.5rem; }
+.st-key-answer [data-testid="stMetricValue"] { font-family: Caprasimo, serif; font-weight: 400; font-size: 4rem; line-height: 1.05; color: var(--blue); }
+
+/* Range strip on the Prediction page */
+.strip { position: relative; height: 5.1rem; margin: 0.2rem 0 0.4rem; font-size: 0.875rem; color: var(--muted); }
+.strip i { position: absolute; top: 2.05rem; height: 0.9rem; border-radius: 999px; }
+.strip .track { left: 0; right: 0; background: #DCDFE8; }
+.strip .band { background: #478C88; }
+.strip .dot { width: 1.5rem; height: 1.5rem; top: 1.75rem; margin-left: -0.75rem; background: var(--blue); border: 3px solid #fff; box-shadow: 0 1px 4px rgb(14 25 67 / 0.35); }
+.strip .usual { width: 3px; height: 1.7rem; top: 1.65rem; margin-left: -1.5px; background: var(--ink); }
+.strip span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.strip .over { top: 0; } .strip .under { top: 3.55rem; } .strip .zero { left: 0; transform: none; }
+
+/* Feedback */
+button { transition: background-color 160ms ease, border-color 160ms ease, transform 140ms var(--ease); }
+button:active, .st-key-view [data-testid="stRadioOption"]:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) {
+  .st-key-view [data-testid="stRadioOption"]:not([data-selected="true"]):hover { background: rgb(29 52 138 / 0.09); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation-duration: 0.01ms !important; } }
+
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] { width: calc(100% - 1.25rem); margin: 4.4rem 0.625rem 1.5rem; padding: 1.75rem 1rem 1.5rem; border-radius: 20px; }
+  [data-testid="stMain"] h1 { font-size: 2rem; }
+  [data-testid="stHorizontalBlock"] { row-gap: 1rem; }
+  [data-testid="stExpandSidebarButton"] { width: auto; padding: 0.35rem 0.9rem 0.35rem 0.6rem; border: 1.5px solid var(--frame); border-radius: 999px; }
+  [data-testid="stExpandSidebarButton"]::after { content: "Menu"; font-size: 0.95rem; font-weight: 600; color: var(--frame); }
+  .st-key-view [data-testid="stRadioOption"] { min-height: 2.75rem; }
+  .st-key-stats [data-testid="stHorizontalBlock"] { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 1rem; }
+  .st-key-stats [data-testid="stColumn"] { width: auto; min-width: 0; }
+  .st-key-stats [data-testid="stColumn"]:has([data-testid="stSelectbox"]) { grid-column: 1 / -1; }
+}
