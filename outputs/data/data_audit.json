@@ -1,0 +1,103 @@
+{
+  "rows": 300153,
+  "input_columns": 10,
+  "missing_values": 0,
+  "duplicate_rows_without_index": 0,
+  "rows_sharing_all_inputs": 3142,
+  "input_groups_with_different_prices": 1555,
+  "class_changes_in_file_order": 1,
+  "r2_from_class_alone": 0.8796,
+  "flight_codes": 1561,
+  "test_rows_whose_inputs_also_occur_in_train_pct": 3.9,
+  "categories": {
+    "airline": [
+      "AirAsia",
+      "Air_India",
+      "GO_FIRST",
+      "Indigo",
+      "SpiceJet",
+      "Vistara"
+    ],
+    "source_city": [
+      "Bangalore",
+      "Chennai",
+      "Delhi",
+      "Hyderabad",
+      "Kolkata",
+      "Mumbai"
+    ],
+    "departure_time": [
+      "Afternoon",
+      "Early_Morning",
+      "Evening",
+      "Late_Night",
+      "Morning",
+      "Night"
+    ],
+    "arrival_time": [
+      "Afternoon",
+      "Early_Morning",
+      "Evening",
+      "Late_Night",
+      "Morning",
+      "Night"
+    ],
+    "destination_city": [
+      "Bangalore",
+      "Chennai",
+      "Delhi",
+      "Hyderabad",
+      "Kolkata",
+      "Mumbai"
+    ],
+    "class": [
+      "Business",
+      "Economy"
+    ],
+    "stops": [
+      "one",
+      "two_or_more",
+      "zero"
+    ]
+  },
+  "business_airlines": [
+    "Air_India",
+    "Vistara"
+  ],
+  "price_inr": {
+    "Business": {
+      "count": 93487.0,
+      "mean": 52540.1,
+      "std": 12969.3,
+      "min": 12000.0,
+      "25%": 45185.0,
+      "50%": 53164.0,
+      "75%": 60396.0,
+      "max": 123071.0
+    },
+    "Economy": {
+      "count": 206666.0,
+      "mean": 6572.3,
+      "std": 3743.5,
+      "min": 1105.0,
+      "25%": 4173.0,
+      "50%": 5772.0,
+      "75%": 7746.0,
+      "max": 42349.0
+    }
+  },
+  "duration_hours": [
+    0.83,
+    49.83
+  ],
+  "days_left": [
+    1,
+    49
+  ],
+  "train_rows": 240122,
+  "test_rows": 60031,
+  "business_share": {
+    "train": 0.3115,
+    "test": 0.3115
+  }
+}
