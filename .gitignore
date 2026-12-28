@@ -230,3 +230,13 @@ __marimo__/
 .venv/
 .env
 
+
+# Large files that step 5 and step 6 rebuild. Step 6 "final" reads the one that is kept.
+*_oof.npz
+!outputs/models/runs/E12-E6_oof.npz
+
+# Zips made by scripts/make_submission.py
+submission/
+
+# The repository is public, and these files hold names, matric numbers and photos
+report/
