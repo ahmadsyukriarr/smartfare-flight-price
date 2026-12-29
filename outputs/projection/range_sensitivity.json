@@ -37,6 +37,25 @@
       }
     ]
   },
+  "all_49_days_divided_by_mean": {
+    "mean_rm": 837.73,
+    "day14_80_low": 740.02,
+    "day14_80_high": 921.94,
+    "past_weeks": [
+      {
+        "validated_on": "days 36-42",
+        "mape_pct": 5.38,
+        "days_inside_80": 7,
+        "days_inside_95": 7
+      },
+      {
+        "validated_on": "days 43-49",
+        "mape_pct": 1.58,
+        "days_inside_80": 7,
+        "days_inside_95": 7
+      }
+    ]
+  },
   "mape_when_fares_are_divided_by_their_mean": [
     {
       "validated_on": "days 29-35",

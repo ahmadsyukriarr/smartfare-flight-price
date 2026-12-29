@@ -2,7 +2,7 @@
 
 1. Does a weekly pattern help? Damped Holt against Holt-Winters with a 7-day season.
 2. Does the ranking hold on other weeks? Three validation windows instead of one.
-3. Why is the range wide? Refit without the 15 high-fare days closest to departure.
+3. Why is the range wide? Refit without the 15 high-fare days closest to departure, and on fares divided by their mean.
 4. Does the ranking depend on how the fit starts? Refit both methods on fares divided by their mean.
 """
 
@@ -34,6 +34,13 @@ def holt_winters(series: pd.Series, steps: int) -> np.ndarray:
     fit = ETSModel(series / level, error="add", trend="add", damped_trend=True, seasonal="add",
                    seasonal_periods=SEASONAL_PERIOD).fit(disp=False)
     return fit.forecast(steps).to_numpy(float) * level
+
+
+def scaled_ets(series: pd.Series, steps: int) -> tuple[dict[str, np.ndarray], dict[str, object]]:
+    """Damped Holt on fares divided by their mean, returned in RM."""
+    level = series.mean()
+    fc, params = fit_and_forecast_ets(series / level, steps)
+    return {k: v * level for k, v in fc.items()}, params
 
 
 def mape(actual, pred) -> float:
@@ -78,15 +85,17 @@ def main() -> None:
 
     s = daily["mean_price_rm"]
     width = {}
-    for label, series in (("all_49_days", s), ("days_16_to_49", s.iloc[15:])):
-        fc, _ = fit_and_forecast_ets(series, FORECAST_HORIZON)
+    cases = (("all_49_days", 0, fit_and_forecast_ets), ("days_16_to_49", 15, fit_and_forecast_ets),
+             ("all_49_days_divided_by_mean", 0, scaled_ets))
+    for label, start, fit in cases:
+        fc, _ = fit(s.iloc[start:], FORECAST_HORIZON)
         width[label] = {"mean_rm": round(float(fc["point"].mean()), 2),
                         "day14_80_low": round(float(fc["lo80"][-1]), 2), "day14_80_high": round(float(fc["hi80"][-1]), 2)}
-    # Would the narrower range have held in the past two weeks?
-    for label, start in (("all_49_days", 0), ("days_16_to_49", 15)):
+    # Would each range have held in the past two weeks?
+    for label, start, fit in cases:
         checks = []
         for n in (35, 42):
-            fc, _ = fit_and_forecast_ets(s.iloc[start:n], WINDOW)
+            fc, _ = fit(s.iloc[start:n], WINDOW)
             actual = s.iloc[n:n + WINDOW].to_numpy(float)
             checks.append({"validated_on": f"days {n + 1}-{n + WINDOW}", "mape_pct": round(mape(actual, fc["point"]), 2),
                            "days_inside_80": int(((actual >= fc["lo80"]) & (actual <= fc["hi80"])).sum()),
