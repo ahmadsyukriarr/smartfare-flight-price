@@ -354,7 +354,7 @@ def main() -> None:
          f"~{stable_bus_share * 100:.1f}% Business share)",
          base),
         ("Fuel Surcharge (+10%)",
-         "Proposal primary what-if: uniform +10% jet-fuel surcharge shock across all cabins",
+         "A 10% fuel surcharge, added in full to every fare in both classes",
          base * 1.10),
         ("Late-Booking Shift (Days 1-15 Premium)",
          f"Compressed booking window applying empirical days 1-15 premium (+{(late_overall - 1) * 100:.1f}%)",

@@ -46,7 +46,7 @@ Our target was a MAPE of 10% or less and an R² of at least 0.95. The model meet
 
 - **Source:** Kaggle, [Flight Price Prediction](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction) (Bathwal, 2022), scraped from EaseMyTrip
 - **Coverage:** 300,153 listings between 6 Indian cities, for departures from 11 Feb to 31 Mar 2022
-- **Raw files (included in this repo):** `Clean_Dataset.csv` for the prediction, `economy.csv` and `business.csv` for the daily fares, all in `data/raw/`
+- **Raw files (included in this repo):** `Clean_Dataset.csv` for the prediction and the daily fares, `economy.csv` and `business.csv` to check the dates, all in `data/raw/`
 - **Currency:** 100 INR = RM 4.4909, the Bank Negara Malaysia middle rate (1200 session) on 23 December 2026. https://data.bnm.gov.my
 
 The data has no personal information.

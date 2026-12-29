@@ -258,7 +258,7 @@ def projection() -> None:
     history, forecast, scenarios, summary = load_projection()
     st.title(":blue[Where is the average fare] :green[heading?]", anchor=False)
     pick, k1, k2, k3 = st.container(key="stats").columns([7, 8, 8, 7], gap="medium")
-    name = pick.selectbox("Scenario", summary["scenario"].tolist(), help="Fuel Surcharge (+10%) is the proposal's what-if.")
+    name = pick.selectbox("Scenario", summary["scenario"].tolist(), help="Fuel Surcharge (+10%) is our main scenario.")
     chosen = summary.set_index("scenario").loc[name]
     pick.caption(chosen["description"])
     path = scenarios[scenarios["scenario"] == name].reset_index(drop=True)

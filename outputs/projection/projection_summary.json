@@ -281,7 +281,7 @@
     },
     {
       "scenario": "Fuel Surcharge (+10%)",
-      "description": "Proposal primary what-if: uniform +10% jet-fuel surcharge shock across all cabins",
+      "description": "A 10% fuel surcharge, added in full to every fare in both classes",
       "mean_14d_rm": 920.77,
       "min_14d_rm": 914.14,
       "max_14d_rm": 931.6,
