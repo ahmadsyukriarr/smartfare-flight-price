@@ -147,7 +147,3 @@ Exact versions are in `requirements.txt`. Full references for the cited papers a
 - Pull `main` before starting work each day.
 - One person per notebook; shared code goes in `src/`.
 - Clear notebook outputs before committing.
-
-## AI use
-
-AI was used in this project with the lecturer's permission.
