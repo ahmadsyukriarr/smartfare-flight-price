@@ -150,4 +150,4 @@ Exact versions are in `requirements.txt`. Full references for the cited papers a
 
 ## AI use
 
-AI was used in this project with the lecturer's permission. The group submits a separate AI declaration with the report.
+AI was used in this project with the lecturer's permission.
