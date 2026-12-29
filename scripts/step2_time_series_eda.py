@@ -115,7 +115,6 @@ def main() -> None:
         "exchange_rate": {
             "inr_to_myr": INR_TO_MYR,
             "reference_date": EXCHANGE_RATE_DATE,
-            "note": "Confirm fixed rate and date with Project Lead before W9/W12 freeze.",
         },
         "file_audits": audits,
         "date_verification": {

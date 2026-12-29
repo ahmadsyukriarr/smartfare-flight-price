@@ -1,8 +1,7 @@
 {
   "exchange_rate": {
     "inr_to_myr": 0.044909,
-    "reference_date": "2026-12-23",
-    "note": "Confirm fixed rate and date with Project Lead before W9/W12 freeze."
+    "reference_date": "2026-12-23"
   },
   "file_audits": {
     "clean": {
